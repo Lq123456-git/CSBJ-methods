@@ -1,0 +1,22 @@
+# demo / run outputs
+demo_out/
+out/
+*_out/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.python-version
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
